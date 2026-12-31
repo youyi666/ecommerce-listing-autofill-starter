@@ -1,0 +1,30 @@
+{
+  "platform": "tmall",
+  "categoryName": "台式净饮机（示例类目映射模板）",
+  "saleProp": {
+    "p-color": {
+      "label": "颜色分类",
+      "note": "必须为真实颜色词（如 奶白色/深空灰），不要填型号"
+    }
+  },
+  "bindProp": {
+    "p-model": {
+      "label": "型号",
+      "source": "draft.model"
+    },
+    "p-energy": {
+      "label": "能效等级",
+      "specKey": "能效等级"
+    },
+    "p-tank": {
+      "label": "水箱容量(L)",
+      "specKey": "水箱容量",
+      "integerOnly": true
+    },
+    "p-power": {
+      "label": "额定功率(W)",
+      "specKey": "额定功率",
+      "integerOnly": true
+    }
+  }
+}

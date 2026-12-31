@@ -1,0 +1,19 @@
+{
+  "name": "ecommerce-listing-autofill-starter",
+  "version": "1.0.0",
+  "description": "面向电商运营与 AI Coding Agent 的多平台商品资料打包与发布页自动预填开源脚手架（Playwright + 人工最终确认）",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "test": "node --test test/starter.test.cjs",
+    "collect": "node src/collect_product_bundle.cjs",
+    "autofill": "node src/autofill_publish_page.cjs",
+    "preflight": "node src/media_preflight.cjs"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

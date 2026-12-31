@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "sourceUrl": "https://example.com/item/demo-100",
+  "capturedAt": "2026-12-31T00:00:00.000Z",
+  "title": "示例家用台式即热净饮机 4L免安装 RO反渗透",
+  "brand": "示例品牌",
+  "model": "DEMO-100",
+  "barcode69": "6900000000100",
+  "referencePrice": 1299,
+  "keySpecifications": {
+    "能效等级": "一级",
+    "水箱容量": "4",
+    "安装方式": "台式免安装",
+    "额定功率": "2100"
+  },
+  "media": {
+    "mainImageDir": "media/main",
+    "detailImageDir": "media/detail",
+    "videoDir": "media/video"
+  },
+  "note": "通用脱敏示例草稿，请替换为真实采集的 product_draft.json"
+}
